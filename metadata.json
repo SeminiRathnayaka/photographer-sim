@@ -1,0 +1,6 @@
+{
+  "name": "Lumière POV",
+  "description": "First-person 3D portrait and fashion photography simulation game with realistic DSLR optics, bokeh depth of field, and three picturesque locations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
