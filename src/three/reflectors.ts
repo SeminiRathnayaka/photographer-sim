@@ -13,15 +13,6 @@ interface EnvPalette {
 }
 
 const ENV_PALETTES: Record<BiomeId, EnvPalette> = {
-  openworld: {
-    skyTop: 0x26548a,
-    skyHorizon: 0xf4c28e,
-    groundBounce: 0x5c534a,
-    accentA: 0xffe2b8,
-    accentB: 0x60a5fa,
-    accentIntensity: 1.95,
-    skyIntensity: 1.05,
-  },
   beach: {
     skyTop: 0x264b7a,
     skyHorizon: 0xff9a52,

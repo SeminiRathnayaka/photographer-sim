@@ -121,8 +121,7 @@ export function evaluatePortrait(
 
   // Reflector, speedlight, or studio softbox catchlight bonus in backlit/night/dusk scenes
   if (
-    (biome === 'openworld' ||
-      biome === 'city' ||
+    (biome === 'city' ||
       biome === 'alley' ||
       biome === 'paris' ||
       biome === 'beach' ||

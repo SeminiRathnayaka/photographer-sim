@@ -340,9 +340,7 @@ class SoundEngine {
     const weather = this.currentWeather;
 
     const baseFreq =
-      biome === 'openworld'
-        ? 880
-        : biome === 'beach' || biome === 'santorini'
+      biome === 'beach' || biome === 'santorini'
         ? 390
         : biome === 'city'
         ? 1050
